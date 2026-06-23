@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">AvatarXDemo</string>
+    <string name="tagline">Real-Time Avatar &amp; Virtual Try-On</string>
+
+    <string name="permission_rationale">AvatarXDemo needs camera access to track your body and create your avatar in real time.</string>
+    <string name="permission_denied">Camera permission is required to use AvatarX. Please enable it in Settings.</string>
+    <string name="grant_permission">Grant Camera Access</string>
+
+    <string name="nav_home">Home</string>
+    <string name="nav_tracking">Body Tracking</string>
+    <string name="nav_tryon">Try-On</string>
+    <string name="nav_scan">Scan Garment</string>
+
+    <string name="home_title">Welcome to AvatarXDemo</string>
+    <string name="home_subtitle">Create your avatar, track your body, try on garments — all in real time.</string>
+    <string name="start_tracking">Start Body Tracking</string>
+    <string name="start_tryon">Start Virtual Try-On</string>
+    <string name="scan_garment">Scan a Garment</string>
+
+    <string name="switch_camera">Switch Camera</string>
+    <string name="capture_avatar">Capture Avatar</string>
+    <string name="proportions_title">Body Proportions</string>
+    <string name="fps_label">FPS</string>
+</resources>

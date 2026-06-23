@@ -1,0 +1,22 @@
+<resources>
+    <!-- Core brand palette: deep space background, electric violet accent, mint success -->
+    <color name="bg_primary">#0B0E14</color>
+    <color name="bg_surface">#151923</color>
+    <color name="bg_surface_elevated">#1E2330</color>
+
+    <color name="accent_primary">#7C5CFF</color>
+    <color name="accent_secondary">#00E5C7</color>
+    <color name="accent_warm">#FF7A59</color>
+
+    <color name="text_primary">#F5F6FA</color>
+    <color name="text_secondary">#9AA0B4</color>
+    <color name="text_disabled">#565C70</color>
+
+    <color name="skeleton_line">#00E5C7</color>
+    <color name="skeleton_joint">#7C5CFF</color>
+    <color name="overlay_success">#3DDC97</color>
+    <color name="overlay_error">#FF5C7A</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>
